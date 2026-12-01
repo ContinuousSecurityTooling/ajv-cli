@@ -1,4 +1,4 @@
-FROM node:24.23.0-slim
+FROM node:26.14.0-slim
 
 ARG BUILD_DATE
 ARG APP_VERSION
