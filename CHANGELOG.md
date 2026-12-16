@@ -1,3 +1,12 @@
+## [1.0.1](https://github.com/ContinuousSecurityTooling/ajv-cli/compare/v1.0.0...v1.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency glob to v14 [security] ([ffa3768](https://github.com/ContinuousSecurityTooling/ajv-cli/commit/ffa37681e05571170850c925a612585fe34c766b))
+
+
+
 # [1.0.0](https://github.com/ContinuousSecurityTooling/ajv-cli/compare/v0.2.3...v1.0.0) (2026-09-14)
 
 
